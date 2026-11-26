@@ -1,0 +1,157 @@
+/* =====================================================================
+   TEMA FIBRA DE CARBONO — faixas escuras intercaladas com as seções claras
+   Seções: hero (.carbon-hero), Como Funciona, CTA final e rodapé (.carbon-texture)
+
+   Como funciona: .theme-carbon redefine as variáveis de cor só dentro da seção,
+   então textos, bordas, selos e cards se adaptam sem reescrever cada componente.
+   ===================================================================== */
+
+.theme-carbon {
+  --bg-main: #141414;
+  --bg-surface: #161616;
+  --bg-card: rgba(255, 255, 255, 0.045);
+  --bg-card-hover: rgba(255, 255, 255, 0.07);
+  --bg-subtle: rgba(255, 255, 255, 0.07);
+  --text-primary: #FFFFFF;
+  --text-secondary: #C4C8CE;
+  --text-muted: #9097A1;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-medium: rgba(255, 255, 255, 0.22);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-card: 0 10px 30px -8px rgba(0, 0, 0, 0.6);
+
+  position: relative;
+  color: var(--text-primary);
+  background-color: #121212;
+}
+
+/* Fundo tela cheia (imagem recortada acima da faixa amarela original) */
+.carbon-hero {
+  background:
+    radial-gradient(ellipse 70% 60% at 25% 35%, rgba(255, 255, 255, 0.05), transparent 70%),
+    #121212 url('../fotos/fundos-fibra-carbono/carbono-desktop.webp') center top / cover no-repeat;
+}
+
+@media (min-width: 1921px) {
+  .carbon-hero {
+    background-image:
+      radial-gradient(ellipse 70% 60% at 25% 35%, rgba(255, 255, 255, 0.05), transparent 70%),
+      url('../fotos/fundos-fibra-carbono/carbono-desktop-2560.webp');
+  }
+}
+
+@media (max-width: 768px) {
+  .carbon-hero {
+    background-image: url('../fotos/fundos-fibra-carbono/carbono-celular.webp');
+  }
+}
+
+/* Textura repetida (seções de altura variável) com vinheta suave nas bordas */
+.carbon-texture {
+  background:
+    radial-gradient(ellipse 80% 70% at 50% 0%, rgba(255, 255, 255, 0.05), transparent 70%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.45)),
+    #121212 url('../fotos/fundos-fibra-carbono/carbono-textura.webp') 0 0 / 112px repeat;
+}
+
+/* Faixa de corrida amarela (a mesma das artes): linha grossa + linha fina */
+.carbon-hero::after,
+.carbon-stripe-top::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 13px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* no hero, a faixa fecha a seção (grossa embaixo) */
+.carbon-hero::after {
+  bottom: 0;
+  background: linear-gradient(180deg,
+      var(--accent-primary) 0 2px, transparent 2px 5px, var(--accent-primary) 5px 13px);
+}
+
+/* no CTA final, a faixa abre a seção (grossa em cima) */
+.carbon-stripe-top::before {
+  top: 0;
+  background: linear-gradient(180deg,
+      var(--accent-primary) 0 8px, transparent 8px 11px, var(--accent-primary) 11px 13px);
+}
+
+/* ---------------- Ajustes de componentes no escuro ---------------- */
+
+/* Botão principal vira amarelo da marca (preto-sobre-preto sumiria) */
+.theme-carbon .btn-primary {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #111827;
+  font-weight: 700;
+}
+
+.theme-carbon .btn-primary:hover {
+  background-color: var(--accent-primary-hover);
+  border-color: var(--accent-primary-hover);
+  box-shadow: 0 6px 18px rgba(242, 194, 0, 0.3);
+}
+
+.theme-carbon .btn-secondary:hover {
+  border-color: #FFFFFF;
+}
+
+/* "Envelope." em amarelo puro em vez do marca-texto */
+.theme-carbon .highlight-mark {
+  background: none;
+  color: var(--accent-primary);
+  padding: 0;
+}
+
+/* Hero: o quadro da foto e os cards flutuantes continuam claros (contraste com o carbono) */
+.theme-carbon .hero-visual {
+  --bg-main: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F3F4F6;
+  --text-primary: #111827;
+  --text-secondary: #4B5563;
+  --text-muted: #6B7280;
+  --border-subtle: #E5E7EB;
+  --border-medium: #D1D5DB;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.theme-carbon .industrial-display-frame {
+  box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.theme-carbon .hero-stats {
+  border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Como Funciona: cards "vidro" sobre o carbono */
+.theme-carbon .timeline-step {
+  backdrop-filter: blur(2px);
+}
+
+.theme-carbon .timeline-step.is-active {
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: 0 0 0 1px var(--accent-primary), 0 18px 40px -12px rgba(0, 0, 0, 0.7);
+}
+
+/* CTA final e rodapé formam um bloco escuro contínuo */
+.final-cta-section.theme-carbon {
+  border-top: 0;
+  padding-top: 6.5rem;
+}
+
+.site-footer.theme-carbon {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.theme-carbon .footer-links a:hover {
+  color: var(--accent-primary);
+}
+
+.theme-carbon .footer-services-strip {
+  color: var(--accent-primary);
+}

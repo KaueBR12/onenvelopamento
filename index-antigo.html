@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Completo & Meta Tags -->
+  <title>ON Envelopamento & Fabricação | Araquari SC | Envelopamento, Letras-Caixa, Plotter e 3D</title>
+  <meta name="description"
+    content="Não Pinte, Envelope. Envelopamento decorativo e automotivo em Araquari SC e região. Impressão 3D sob medida, plotter de recorte em vinil e letras-caixa para fachadas. Solicite seu orçamento!">
+  <meta name="keywords"
+    content="envelopamento araquari, envelopamento geladeira, envelopamento automotivo, impressão 3d, plotter de recorte, letras caixa, comunicação visual, adesivos personalizados, placas de sinalização">
+  <meta name="author" content="ON Envelopamento">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Redes Sociais & WhatsApp Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ON Envelopamento & Fabricação | Não Pinte, Envelope">
+  <meta property="og:description"
+    content="Envelopamento decorativo e automotivo, impressão 3D, plotter de recorte e letras-caixa em Araquari SC. Solicite orçamento pelo WhatsApp!">
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Tipografias: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Estilos Modulares -->
+  <!-- Ícone da aba do navegador e atalho no celular -->
+  <link rel="icon" href="./src/fotos/icones-on-envelopamento/icone-on-amarelo.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./src/fotos/icones-on-envelopamento/icone-on-amarelo-32.png">
+  <link rel="apple-touch-icon" href="./src/fotos/icones-on-envelopamento/icone-on-amarelo-256.png">
+
+  <link rel="stylesheet" href="./src/styles/variables.css">
+  <link rel="stylesheet" href="./src/styles/base.css">
+  <link rel="stylesheet" href="./src/styles/components.css">
+  <link rel="stylesheet" href="./src/styles/layout.css">
+  <link rel="stylesheet" href="./src/styles/responsive.css">
+  <link rel="stylesheet" href="./src/styles/animations.css">
+  <link rel="stylesheet" href="./src/styles/carbon.css">
+
+  <!-- Esconde o que será animado até o JS assumir (com fallback de segurança em 3s) -->
+  <script>
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('js-anim');
+      setTimeout(function () { document.documentElement.classList.remove('js-anim'); }, 3000);
+    }
+  </script>
+</head>
+
+<body>
+
+  <!-- HEADER FIXO & NAVEGAÇÃO -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#hero" class="brand-logo" aria-label="Página Inicial">
+        <img src="./src/fotos/icones-on-envelopamento/icone-on-amarelo-128.png" class="brand-icon"
+          width="40" height="40" alt="" aria-hidden="true" />
+        <div>
+          <span>ON ENVELOPAMENTO</span>
+          <span class="brand-text-sub">Comunicação Visual & Fabricação</span>
+        </div>
+      </a>
+
+      <!-- Menu de Navegação -->
+      <nav aria-label="Navegação Principal">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">Início</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+          <li><a href="#portfolio" class="nav-link">Projetos</a></li>
+          <li><a href="#como-funciona" class="nav-link">Como Funciona</a></li>
+          <li><a href="#empresas" class="nav-link">Empresas</a></li>
+          <li><a href="#orcamento" class="nav-link">Orçamento</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão Destacado no Cabeçalho & Menu Hamburger -->
+      <div class="header-actions">
+        <a href="#orcamento" class="btn btn-primary" style="padding: 0.65rem 1.25rem; font-size: 0.85rem;">
+          Solicitar Orçamento
+        </a>
+        <button id="mobile-menu-toggle" class="menu-toggle" aria-label="Abrir Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 4. HERO / PRIMEIRA DOBRA -->
+  <section id="hero" class="hero-section theme-carbon carbon-hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="section-badge">Atendimento Araquari SC & Região</div>
+        <h1 class="hero-title">
+          Não pinte. <span class="highlight-mark">Envelope.</span> Projetos e soluções sob medida.
+        </h1>
+        <p class="hero-subtitle">
+          Especialistas em envelopamento decorativo e automotivo, impressão 3D sob demanda, recorte eletrônico em vinil
+          e letras-caixa. Transformamos a sua ideia em realidade com acabamento limpo e materiais de alta durabilidade.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#orcamento" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+            Solicitar Orçamento
+          </a>
+          <a href="#servicos" class="btn btn-secondary">
+            Ver Nossos Serviços
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">+100</span>
+            <span class="stat-label">Projetos Executados</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Trabalho Sob Medida</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">(47) 98440-5428</span>
+            <span class="stat-label">WhatsApp Direto</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Composição Visual Hero -->
+      <div class="hero-visual">
+        <div class="industrial-display-frame">
+          <div class="frame-header-bar">
+            <div class="frame-dots">
+              <span class="frame-dot active"></span>
+              <span class="frame-dot"></span>
+              <span class="frame-dot"></span>
+            </div>
+            <span data-wrap-status>ON // ENVELOPAMENTO & COMUNICAÇÃO VISUAL</span>
+          </div>
+
+          <!-- Efeito "aplicação do vinil": o DEPOIS é revelado sobre o ANTES conforme a rolagem
+               (antes e depois reais, mesmo ângulo — geladeira envelopada em prata) -->
+          <div class="wrap-reveal" data-wrap-reveal>
+            <img src="./src/fotos/geladeira-dako-antes.webp" width="670" height="852"
+              alt="Antes: geladeira branca com marcas de ferrugem" class="hero-main-img wrap-before"
+              loading="eager" />
+            <img src="./src/fotos/geladeira-dako-depois.webp" width="670" height="852"
+              alt="Depois: a mesma geladeira envelopada em prata pela ON, com visual de nova"
+              class="hero-main-img wrap-after" loading="eager" />
+            <span class="wrap-chip wrap-chip-before" aria-hidden="true">Antes</span>
+            <span class="wrap-chip wrap-chip-after" aria-hidden="true">Depois</span>
+            <svg class="wrap-squeegee" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <line class="wrap-sheen" x1="0" y1="0" x2="0" y2="100" />
+              <line class="wrap-blade" x1="0" y1="0" x2="0" y2="100" />
+            </svg>
+          </div>
+
+          <!-- Card Flutuante 1: Destaque Envelopamento -->
+          <div class="hero-badge-floating hero-badge-bottom">
+            <div class="badge-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M3 9h18" />
+                <path d="M9 21V9" />
+              </svg>
+            </div>
+            <div>
+              <div class="badge-text-title">Envelopamento Completo</div>
+              <div class="badge-text-sub">Geladeiras, móveis, paredes e veículos</div>
+            </div>
+          </div>
+
+          <!-- Card Flutuante 2: WhatsApp Direto -->
+          <div class="hero-badge-floating hero-badge-top">
+            <div class="badge-icon-box" style="background: rgba(37, 211, 102, 0.12); color: var(--whatsapp-color);">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+              </svg>
+            </div>
+            <div>
+              <div class="badge-text-title">Orçamento Rápido</div>
+              <div class="badge-text-sub">Atendimento no (47) 98440-5428</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SEÇÃO DE SERVIÇOS -->
+  <section id="servicos" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Nossos Serviços</div>
+        <h2 class="section-title">O que produzimos para você</h2>
+        <p class="section-subtitle">
+          Soluções completas com equipamentos modernos e materiais certificados para transformar espaços residenciais,
+          comerciais e projetos industriais.
+        </p>
+      </div>
+
+      <!-- Grid Populado Dinamicamente pelo main.js com base em services.js -->
+      <div id="services-container" class="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- 6. SEÇÃO DIFERENCIAIS -->
+  <section id="diferenciais" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Por Que Escolher a ON</div>
+        <h2 class="section-title">Acabamento refinado e atenção a cada detalhe.</h2>
+        <p class="section-subtitle">
+          Trabalhamos sob demanda para que cada peça, corte ou envelopamento tenha precisão e durabilidade superior.
+        </p>
+      </div>
+
+      <div class="diff-grid">
+        <div class="diff-card">
+          <span class="diff-number">01</span>
+          <h3 class="diff-title">Personalização Completa</h3>
+          <p class="diff-text">Cada projeto é adaptado exatamente às medidas, cores e necessidades práticas do seu
+            espaço ou marca.</p>
+        </div>
+
+        <div class="diff-card">
+          <span class="diff-number">02</span>
+          <h3 class="diff-title">Produção Própria</h3>
+          <p class="diff-text">Corte eletrônico, impressão e aplicação executados com equipamento próprio, garantindo
+            rigor no padrão de qualidade.</p>
+        </div>
+
+        <div class="diff-card">
+          <span class="diff-number">03</span>
+          <h3 class="diff-title">Materiais de Alta Durabilidade</h3>
+          <p class="diff-text">Utilizamos vinis poliméricos, acrílicos e filamentos técnicos com excelente resistência
+            ao uso diário e intempéries.</p>
+        </div>
+
+        <div class="diff-card">
+          <span class="diff-number">04</span>
+          <h3 class="diff-title">Orientação Prévia</h3>
+          <p class="diff-text">Analisamos sua necessidade antes de produzir, indicando a melhor solução de material,
+            acabamento e custo-benefício.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. SEÇÃO PARA QUEM NÃO POSSUI ARQUIVO PRONTO -->
+  <section class="section" style="padding-top: 2rem;">
+    <div class="container">
+      <div class="no-file-box">
+        <div>
+          <div class="section-badge">Atendimento Descomplicado</div>
+          <h2 class="section-title" style="margin-bottom: 0.85rem;">Não tem o arquivo pronto? Sem problema.</h2>
+          <p style="font-size: 1.05rem; color: var(--text-primary); margin-bottom: 1rem;">
+            Você não precisa ser designer nem entender de softwares 3D para solicitar seu orçamento.
+          </p>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+            Aceitamos fotos do local ou do móvel, desenhos simples no papel com medidas ou referências da internet.
+            Ajudamos a planejar a execução do início ao fim.
+          </p>
+
+          <div class="no-file-list">
+            <div class="no-file-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Fotos do local ou eletrodoméstico</span>
+            </div>
+            <div class="no-file-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Desenhos à mão com medidas básicas</span>
+            </div>
+            <div class="no-file-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Peças antigas para réplica ou reparo</span>
+            </div>
+            <div class="no-file-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Auxílio no ajuste técnico do arquivo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="no-file-action">
+          <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            style="margin: 0 auto 1rem auto; color: var(--text-primary);">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="12" y1="18" x2="12" y2="12"></line>
+            <line x1="9" y1="15" x2="15" y2="15"></line>
+          </svg>
+          <h3 style="font-size: 1.18rem; font-weight: 700; margin-bottom: 0.4rem;">Envie sua Ideia</h3>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 1.35rem;">
+            Mande uma foto no WhatsApp e receba a melhor orientação de material e valores.
+          </p>
+          <a href="#" data-wa="semArquivo" class="btn btn-primary btn-block">
+            Conversar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. PORTFÓLIO DE PROJETOS -->
+  <section id="portfolio" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Portfólio</div>
+        <h2 class="section-title">Trabalhos e projetos recentes</h2>
+        <p class="section-subtitle">
+          Veja exemplos de aplicações executadas. Clique em qualquer projeto para abrir detalhes e materiais utilizados.
+        </p>
+      </div>
+
+      <!-- Filtros + navegação do carrossel -->
+      <div class="portfolio-toolbar">
+        <div id="portfolio-filter-container" class="portfolio-filters"></div>
+        <div class="carousel-nav">
+          <span class="carousel-count" id="portfolio-count" aria-live="polite"></span>
+          <button type="button" class="carousel-btn" id="portfolio-prev" aria-label="Projetos anteriores">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button type="button" class="carousel-btn" id="portfolio-next" aria-label="Próximos projetos">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Carrossel de Projetos (arrasta no celular, setas no desktop) -->
+      <div id="portfolio-grid-container" class="portfolio-grid portfolio-carousel"></div>
+    </div>
+  </section>
+
+  <!-- 8. SEÇÃO "COMO FUNCIONA" -->
+  <section id="como-funciona" class="section theme-carbon carbon-texture">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Etapas</div>
+        <h2 class="section-title">Como funciona, da ideia à entrega</h2>
+        <p class="section-subtitle">
+          Processo direto e transparente para que seu pedido seja produzido com agilidade e sem burocracia.
+        </p>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="timeline-step">
+          <span class="step-num">01</span>
+          <h3 class="step-title">Você envia o pedido</h3>
+          <p class="step-desc">Envie uma foto, medidas ou arquivo com a descrição do que deseja envelopar, cortar ou
+            produzir.</p>
+        </div>
+
+        <div class="timeline-step">
+          <span class="step-num">02</span>
+          <h3 class="step-title">Análise & Orientação</h3>
+          <p class="step-desc">Indicamos o material correto, acabamento ideal e checamos a viabilidade da aplicação.</p>
+        </div>
+
+        <div class="timeline-step">
+          <span class="step-num">03</span>
+          <h3 class="step-title">Orçamento Claro</h3>
+          <p class="step-desc">Você recebe valores transparentes, prazo de execução e formas de pagamento diretamente no
+            WhatsApp.</p>
+        </div>
+
+        <div class="timeline-step">
+          <span class="step-num">04</span>
+          <h3 class="step-title">Produção & Entrega</h3>
+          <p class="step-desc">Iniciamos a fabricação e combinamos a aplicação no local ou a entrega/retirada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 e 11. SEÇÃO PARA EMPRESAS & PARTICULARES -->
+  <section id="empresas" class="section section-alt">
+    <div class="container">
+      <div class="dual-segment-grid">
+
+        <!-- Bloco B2B: Empresas -->
+        <article class="segment-card highlight">
+          <span class="segment-tag">Empresas & Comércio</span>
+          <h3 class="segment-title">Soluções para Negócios</h3>
+          <p class="segment-desc">
+            Comunicação visual e identificação para empresas que buscam valorizar sua presença física e padronizar sua
+            marca.
+          </p>
+
+          <div class="segment-items-grid">
+            <span class="segment-item-check">Fachadas e Letreiros em ACM</span>
+            <span class="segment-item-check">Identificação de Ambientes</span>
+            <span class="segment-item-check">Letras-Caixa com Iluminação</span>
+            <span class="segment-item-check">Envelopamento de Frotas</span>
+            <span class="segment-item-check">Placas de Sinalização</span>
+            <span class="segment-item-check">Adesivação de Vitrines</span>
+            <span class="segment-item-check">Protótipos & Peças Técnicas</span>
+            <span class="segment-item-check">Totens e Placas de Recepção</span>
+          </div>
+
+          <a href="#" data-wa="empresas" class="btn btn-primary btn-block">
+            Orçamento para Empresas
+          </a>
+        </article>
+
+        <!-- Bloco B2C: Particulares -->
+        <article class="segment-card">
+          <span class="segment-tag">Decoração & Pessoal</span>
+          <h3 class="segment-title">Projetos Personalizados</h3>
+          <p class="segment-desc">
+            Envelopamento residencial, peças exclusivas em 3D, adesivos decorativos e soluções sob medida para sua casa.
+          </p>
+
+          <div class="segment-items-grid">
+            <span class="segment-item-check">Geladeiras e Freezers</span>
+            <span class="segment-item-check">Móveis e Armários de Cozinha</span>
+            <span class="segment-item-check">Mesas e Tampos em Vinil</span>
+            <span class="segment-item-check">Envelopamento de Veículos</span>
+            <span class="segment-item-check">Peças de Reposição em 3D</span>
+            <span class="segment-item-check">Letreiros e Nomes em Acrílico</span>
+            <span class="segment-item-check">Adesivos Decorativos de Parede</span>
+            <span class="segment-item-check">Suportes e Organizadores</span>
+          </div>
+
+          <a href="#" data-wa="particulares" class="btn btn-secondary btn-block">
+            Criar Projeto Personalizado
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. CALCULADORA & FORMULÁRIO DE ORÇAMENTO -->
+  <section id="orcamento" class="section">
+    <div class="container">
+      <div class="section-header" style="text-align: center; max-width: 720px; margin-left: auto; margin-right: auto;">
+        <div class="section-badge">Orçamento Ágil</div>
+        <h2 class="section-title">Solicite seu Orçamento</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          Informe os detalhes do projeto. Os dados serão organizados automaticamente e enviados ao nosso WhatsApp para
+          retorno rápido.
+        </p>
+      </div>
+
+      <div class="budget-box" style="max-width: 820px; margin: 0 auto;">
+        <form id="budget-calculator-form">
+          <div class="form-grid">
+
+            <!-- Tipo de Serviço -->
+            <div class="form-group">
+              <label for="budget-service" class="form-label">
+                Tipo de Serviço <span>*</span>
+              </label>
+              <select id="budget-service" class="form-control" required>
+                <option value="Envelopamento">Envelopamento (Geladeira, Móveis, Veículos, Paredes)</option>
+                <option value="Impressão 3D">Impressão 3D (Peças técnicas, protótipos, decoração)</option>
+                <option value="Plotter de recorte">Plotter de Recorte (Adesivos, vitrines, veículos)</option>
+                <option value="Letra-caixa">Letras-Caixa (Fachadas, letreiros, LED)</option>
+                <option value="Comunicação visual">Comunicação Visual (Placas, sinalização predial)</option>
+                <option value="Outro projeto personalizado">Outro projeto personalizado sob medida</option>
+              </select>
+            </div>
+
+            <!-- Quantidade -->
+            <div class="form-group">
+              <label for="budget-quantity" class="form-label">
+                Quantidade estimada <span>*</span>
+              </label>
+              <input type="number" id="budget-quantity" class="form-control" min="1" value="1" required />
+            </div>
+
+            <!-- Medidas (LxAxP) -->
+            <div class="form-group full">
+              <label class="form-label">
+                Medidas aproximadas (Largura x Altura x Profundidade) <span>(cm ou m)</span>
+              </label>
+              <div class="dimensions-row">
+                <input type="text" id="budget-width" class="form-control" placeholder="Largura (ex: 60cm)" />
+                <input type="text" id="budget-height" class="form-control" placeholder="Altura (ex: 1.80m)" />
+                <input type="text" id="budget-depth" class="form-control" placeholder="Profundidade / Espessura" />
+              </div>
+            </div>
+
+            <!-- Material Pretendido -->
+            <div class="form-group">
+              <label for="budget-material" class="form-label">
+                Acabamento ou Material <span>(opcional)</span>
+              </label>
+              <input type="text" id="budget-material" class="form-control"
+                placeholder="Ex: Preto fosco, Aço escovado, Acrílico, ACM, PLA..." />
+            </div>
+
+            <!-- Upload de Arquivo -->
+            <div class="form-group">
+              <label class="form-label">
+                Foto ou Arquivo de Referência <span>(opcional)</span>
+              </label>
+              <label class="form-file-drop" for="budget-file">
+                <input type="file" id="budget-file" style="display: none;"
+                  accept=".stl,.obj,.step,.dxf,.svg,.pdf,.png,.jpg,.jpeg" />
+                <span id="file-selected-name" style="font-size: 0.85rem; color: var(--text-secondary);">
+                  Clique para anexar imagem ou arquivo (ou envie no WhatsApp)
+                </span>
+              </label>
+            </div>
+
+            <!-- Observações -->
+            <div class="form-group full">
+              <label for="budget-notes" class="form-label">
+                Detalhes adicionais <span>(onde será aplicado, cor desejada, etc.)</span>
+              </label>
+              <textarea id="budget-notes" class="form-control" rows="3"
+                placeholder="Ex: Gostaria de envelopar uma geladeira duplex em preto fosco em Araquari..."></textarea>
+            </div>
+
+          </div>
+
+          <div class="budget-disclaimer">
+            ℹ️ Cada projeto tem medidas e características próprias. Avaliamos a foto ou medidas para passar o valor
+            exato e prazo com transparência no WhatsApp.
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp btn-block" style="padding: 1rem; font-size: 1rem;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+            </svg>
+            ENVIAR DETALHES PARA O WHATSAPP
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. DEPOIMENTOS -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Avaliações</div>
+        <h2 class="section-title">O que dizem nossos clientes</h2>
+        <p class="section-subtitle">
+          A confiança de quem já transformou ambientes, frotas e projetos conosco.
+        </p>
+      </div>
+
+      <!-- Populado dinamicamente com TESTIMONIALS_DATA -->
+      <div id="testimonials-container" class="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- 15. FAQ -->
+  <section id="faq" class="section">
+    <div class="container" style="max-width: 860px;">
+      <div class="section-header" style="text-align: center;">
+        <div class="section-badge">Perguntas Frequentes</div>
+        <h2 class="section-title">Dúvidas Comuns</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          Tudo sobre os materiais, processo de orçamento, prazos e atendimento.
+        </p>
+      </div>
+
+      <!-- FAQ Acordeão Populado Dinamicamente -->
+      <div id="faq-container" class="faq-list"></div>
+    </div>
+  </section>
+
+  <!-- 16. CTA FINAL -->
+  <section class="final-cta-section theme-carbon carbon-texture carbon-stripe-top">
+    <div class="container final-cta-box">
+      <div class="section-badge">Atendimento Rápido</div>
+      <h2 class="final-cta-title">Não Pinte, Envelope. Vamos começar seu projeto?</h2>
+      <p class="final-cta-desc">
+        Mande uma mensagem agora no WhatsApp com fotos ou ideias do que deseja fazer e receba uma orientação completa.
+      </p>
+
+      <div class="final-cta-buttons">
+        <a href="#orcamento" class="btn btn-primary" style="padding: 0.9rem 1.8rem;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          SOLICITAR ORÇAMENTO
+        </a>
+        <a href="#" data-wa="default" class="btn btn-whatsapp" style="padding: 0.9rem 1.8rem;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+          </svg>
+          FALAR NO WHATSAPP
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 17. RODAPÉ -->
+  <footer class="site-footer theme-carbon carbon-texture">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <img src="./src/fotos/icones-on-envelopamento/icone-on-amarelo-128.png" class="brand-icon" width="40" height="40" alt="" aria-hidden="true" />
+            <span>ON ENVELOPAMENTO</span>
+          </div>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 1.2rem; line-height: 1.6;">
+            Especialistas em envelopamento decorativo e automotivo, comunicação visual, letras-caixa, plotter de recorte
+            e fabricação 3D sob medida.
+          </p>
+          <div class="footer-services-strip">
+            Não Pinte, Envelope. Atendimento Araquari SC e Região.
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Serviços</h4>
+          <ul class="footer-links">
+            <li><a href="#servicos">Envelopamento Decorativo</a></li>
+            <li><a href="#servicos">Envelopamento Automotivo</a></li>
+            <li><a href="#servicos">Impressão 3D Sob Medida</a></li>
+            <li><a href="#servicos">Plotter de Recorte em Vinil</a></li>
+            <li><a href="#servicos">Letras-Caixa & Fachadas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#como-funciona">Como Funciona</a></li>
+            <li><a href="#orcamento">Orçamento</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Contato</h4>
+          <ul class="footer-links">
+            <li><strong>WhatsApp:</strong> <span class="wa-display-number">(47) 98440-5428</span></li>
+            <li><strong>Instagram:</strong> <a href="https://www.instagram.com/on.envelopamento/" target="_blank"
+                rel="noopener noreferrer">@on.envelopamento</a></li>
+            <li><strong>Localização:</strong> Araquari - SC</li>
+            <li><strong>Horário:</strong> Seg. a Sex. 08h30 às 18h00 | Sáb. 09h às 13h</li>
+          </ul>
+          <a href="#" data-wa="default" class="btn btn-whatsapp"
+            style="margin-top: 1rem; width: 100%; font-size: 0.85rem; padding: 0.65rem 1rem;">
+            Chamar no WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 ON Envelopamento. Todos os direitos reservados.
+        </div>
+        <div>
+          Atendimento em Araquari SC e Região.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="#" data-wa="default" class="whatsapp-floating" aria-label="Falar conosco no WhatsApp">
+    <div class="whatsapp-badge-pulse"></div>
+    <span class="whatsapp-tooltip">Orçamento no WhatsApp</span>
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+    </svg>
+  </a>
+
+  <!-- MODAL / LIGHTBOX DO PORTFÓLIO -->
+  <div id="portfolio-lightbox" class="lightbox-modal" data-lenis-prevent role="dialog" aria-modal="true"
+    aria-labelledby="lightbox-title">
+    <div class="lightbox-content">
+      <button id="lightbox-close-btn" class="lightbox-close" aria-label="Fechar Modal">&times;</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="" />
+        <div id="lightbox-gallery" class="lightbox-gallery" hidden></div>
+      </div>
+      <div class="lightbox-info">
+        <span id="lightbox-category" class="section-badge" style="margin-bottom: 0.6rem;"></span>
+        <h3 id="lightbox-title" style="font-size: 1.4rem; font-weight: 700; margin-bottom: 0.6rem;"></h3>
+        <p id="lightbox-desc"
+          style="color: var(--text-secondary); margin-bottom: 1.2rem; font-size: 0.95rem; line-height: 1.5;"></p>
+
+        <div
+          style="background: var(--bg-subtle); border: 1px solid var(--border-subtle); padding: 1rem; border-radius: var(--radius-card); margin-bottom: 1.5rem;">
+          <div style="font-size: 0.85rem; margin-bottom: 0.4rem;">
+            <strong>Materiais & Acabamento:</strong>
+            <span id="lightbox-materials" style="color: var(--text-secondary);"></span>
+          </div>
+          <div style="font-size: 0.85rem;">
+            <strong>Aplicação:</strong>
+            <span id="lightbox-app" style="color: var(--text-secondary);"></span>
+          </div>
+        </div>
+
+        <a id="lightbox-wa-btn" href="#" class="btn btn-whatsapp btn-block">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+          </svg>
+          Quero um projeto parecido
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script Principal Modular -->
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>

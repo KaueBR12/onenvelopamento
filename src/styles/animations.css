@@ -1,0 +1,241 @@
+/* ANIMAÇÕES DE ROLAGEM — complementa src/animations.js */
+
+/* Com o Lenis ativo, a rolagem suave nativa (base.css) precisa ser desligada */
+html.lenis {
+  scroll-behavior: auto;
+}
+
+/* Estado inicial enquanto o JS não assume (classe colocada no <head>) */
+.js-anim .hero-title {
+  visibility: hidden;
+}
+
+.js-anim .wrap-after {
+  clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+}
+
+/* Palavras dos títulos: a máscara recorta a subida de cada palavra.
+   Padding extra evita cortar acentos e descendentes (ç, g, p). */
+.split-word-mask {
+  padding: 0.1em 0 0.14em;
+  margin: -0.1em 0 -0.14em;
+}
+
+/* ---------------------------------------------------------------- */
+/* HERO — aplicação do vinil                                        */
+/* ---------------------------------------------------------------- */
+.wrap-reveal {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-sharp);
+  --edge-opacity: 0;
+}
+
+.wrap-reveal .hero-main-img {
+  display: block;
+}
+
+/* Antes/depois em pé (geladeira): quadro mais alto para mostrar o eletrodoméstico quase inteiro */
+.wrap-reveal .hero-main-img {
+  height: 470px;
+  object-position: 50% 30%;
+}
+
+@media (max-width: 768px) {
+  .wrap-reveal .hero-main-img {
+    height: 420px;
+  }
+}
+
+/* Etiquetas Antes/Depois: cada uma some quando a espátula passa por ela */
+.wrap-chip {
+  position: absolute;
+  top: 14px;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-pill);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.wrap-chip-before {
+  right: 14px;
+  background: rgba(17, 24, 39, 0.75);
+  color: #FFFFFF;
+  opacity: var(--before-chip, 0); /* padrão sem JS: a foto exibida é o "depois" */
+}
+
+.wrap-chip-after {
+  left: 14px;
+  background: var(--accent-primary);
+  color: #111827;
+  opacity: var(--after-chip, 1);
+}
+
+/* Camada "vinil aplicado" por cima, recortada pelo JS */
+.wrap-after {
+  position: absolute;
+  inset: 0;
+  will-change: clip-path;
+}
+
+/* Espátula: linha amarela + brilho que acompanham a borda do vinil */
+.wrap-squeegee {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: var(--edge-opacity);
+  transition: opacity 0.3s ease;
+}
+
+.wrap-squeegee line {
+  vector-effect: non-scaling-stroke;
+  stroke-linecap: round;
+}
+
+.wrap-blade {
+  stroke: var(--accent-primary);
+  stroke-width: 4px;
+  filter: drop-shadow(0 0 6px rgba(242, 194, 0, 0.6));
+}
+
+.wrap-sheen {
+  stroke: #FFFFFF;
+  stroke-width: 22px;
+  opacity: 0.28;
+}
+
+/* ---------------------------------------------------------------- */
+/* SERVIÇOS — rolagem horizontal (desktop, classe aplicada pelo JS) */
+/* ---------------------------------------------------------------- */
+/* Travada no topo da tela: o espaçamento compacto faz tudo caber abaixo do header fixo */
+#servicos.is-horizontal {
+  overflow: hidden;
+  padding-top: calc(var(--header-height) + 1.75rem);
+  padding-bottom: 2.5rem;
+}
+
+#servicos.is-horizontal .section-header {
+  margin-bottom: 1.75rem;
+}
+
+#servicos.is-horizontal .service-card {
+  padding: 1.6rem 1.5rem;
+}
+
+#servicos.is-horizontal .service-icon-wrap {
+  margin-bottom: 1rem;
+}
+
+#servicos.is-horizontal .services-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+  gap: 1.5rem;
+  padding-top: 4px; /* espaço para o hover translateY dos cards */
+  will-change: transform;
+}
+
+#servicos.is-horizontal .service-card {
+  flex: 0 0 auto;
+  width: clamp(320px, 27vw, 390px);
+}
+
+.h-scroll-progress {
+  margin-top: 2rem;
+  width: min(260px, 40%);
+  height: 3px;
+  background: var(--border-subtle);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.h-scroll-progress span {
+  display: block;
+  height: 100%;
+  background: var(--accent-primary);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+/* ---------------------------------------------------------------- */
+/* COMO FUNCIONA — trilha de progresso (classes aplicadas pelo JS)  */
+/* ---------------------------------------------------------------- */
+.timeline-rail {
+  --dot: 14px;
+  --pad: 1.8rem; /* mesmo padding lateral do .timeline-step */
+  --gap: 1.5rem; /* mesmo gap do .timeline-grid */
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap);
+  margin-bottom: 1.25rem;
+}
+
+/* trilha cinza e preenchimento amarelo: do 1º ao último ponto */
+.timeline-rail::before,
+.timeline-rail-fill {
+  content: '';
+  position: absolute;
+  top: calc(var(--dot) / 2 - 1px);
+  left: calc(var(--pad) + var(--dot) / 2);
+  right: calc((100% - 3 * var(--gap)) / 4 - var(--pad) - var(--dot) / 2);
+  height: 2px;
+  background: var(--border-subtle);
+}
+
+.timeline-rail-fill {
+  background: var(--accent-primary);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.timeline-rail-cell {
+  padding-left: var(--pad);
+}
+
+.timeline-rail-dot {
+  position: relative;
+  display: block;
+  width: var(--dot);
+  height: var(--dot);
+  border-radius: 50%;
+  background: var(--bg-main);
+  border: 2px solid var(--border-medium);
+  transition: background 0.3s, border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+
+.timeline-rail-dot.is-active {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 5px var(--accent-primary-subtle);
+  transform: scale(1.1);
+}
+
+/* etapas: apagadas até a linha chegar nelas */
+.timeline-animated .timeline-step {
+  opacity: 0.4;
+  transform: translateY(14px);
+  transition: opacity 0.5s ease, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timeline-animated .timeline-step.is-active {
+  opacity: 1;
+  transform: none;
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-card);
+}
+
+/* Acessibilidade: sem animações para quem pediu menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  .wrap-squeegee {
+    display: none;
+  }
+}

@@ -1,0 +1,40 @@
+# Dependências
+node_modules/
+
+.agent
+# Build do Vite
+dist/
+dist-ssr/
+*.local
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cache de ferramentas
+.vite/
+.cache/
+.eslintcache
+
+# Screenshots do verificador de rolagem
+verificacao/
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini

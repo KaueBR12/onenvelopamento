@@ -1,0 +1,55 @@
+:root {
+  /* Paleta Clean Minimalista — Estúdio Contemporâneo */
+  --bg-main: #FFFFFF;              /* Branco puro */
+  --bg-surface: #F8F9FA;           /* Cinza arquitetônico muito suave */
+  --bg-surface-elevated: #FFFFFF;  /* Superfície elevada em branco */
+  --bg-card: #FFFFFF;              /* Card limpo com borda precisa */
+  --bg-card-hover: #FAFAFB;        /* Hover sutil */
+  --bg-subtle: #F3F4F6;            /* Áreas secundárias e badges */
+  --bg-dark-contrast: #111827;     /* Bloco escuro de alto contraste pontual */
+  
+  /* Cores de Acento & Destaque — Amarelo da marca ON */
+  --accent-primary: #F2C200;       /* Amarelo dourado ON Envelopamento */
+  --accent-primary-hover: #D4AA00;
+  --accent-primary-subtle: rgba(242, 194, 0, 0.12);
+  
+  /* Detalhes Técnicos Secundários Sóbrios */
+  --accent-secondary: #0D9488;     /* Verde técnico petróleo sóbrio */
+  --accent-secondary-subtle: rgba(13, 148, 136, 0.1);
+
+  /* WhatsApp Oficial */
+  --whatsapp-color: #25D366;
+  --whatsapp-hover: #20BA5A;
+
+  /* Tipografia & Contrastes — Alto contraste legível */
+  --text-primary: #111827;         /* Preto grafite profundo */
+  --text-secondary: #4B5563;       /* Chumbo médio para parágrafos */
+  --text-muted: #6B7280;           /* Cinza para legendas e metadados */
+  --text-inverse: #FFFFFF;         /* Branco para botões escuros e contrastes */
+
+  /* Linhas e Bordas Milimétricas e Limpas */
+  --border-subtle: #E5E7EB;        /* Linha sutil padrão */
+  --border-medium: #D1D5DB;        /* Linha média para inputs e separadores */
+  --border-accent: #F2C200;        /* Borda na cor da marca */
+  --border-dark: #111827;          /* Borda preta editorial */
+  
+  /* Geometria: Sharp & Arquitetônica */
+  --radius-sharp: 2px;
+  --radius-card: 6px;
+  --radius-btn: 4px;
+  --radius-pill: 9999px;
+  
+  /* Sombras Óticas Naturais (Zero neons artificiais) */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.05), 0 10px 25px -5px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 16px 32px -4px rgba(0, 0, 0, 0.08);
+  --shadow-dropdown: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  /* Transições Precisas */
+  --transition-fast: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: 300ms cubic-bezier(0.16, 1, 0.3, 1);
+  
+  /* Grid & Layout */
+  --max-width: 1220px;
+  --header-height: 76px;
+}
