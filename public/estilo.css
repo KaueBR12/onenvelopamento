@@ -629,3 +629,13 @@ html.ligando .apagao-dica, html.ligando .apagao-seta { opacity: 0; transition: o
 .prova-insta strong { font-weight: 700; }
 .rodape-links a { display: inline-flex; align-items: center; gap: 6px; }
 .ig-rodape { width: 16px; height: 16px; }
+
+/* "ON" dentro do texto, no mesmo bloco da marca (preto + amarelo) */
+.marca-on {
+  display: inline-block;
+  background: var(--preto); color: var(--amarelo);
+  padding: 0.1em 0.22em 0.04em;
+  border-radius: 0.16em;
+  line-height: 1;
+  transform: rotate(-2deg);
+}
