@@ -97,3 +97,7 @@ A rolagem conduz uma **espátula de aplicação** pela tela. Ela empurra a pelí
 - A pessoa achou a página "sem vida, só preto" e pediu algo de plotagem: entraram o mostruário de acabamentos (recortados das fotos reais) e a cena do plotter (recorte + descasque).
 - Depois pediu o estilo "brutalista cinético" com o **amarelo da logo** como cor principal, aplicado ao **site principal** (raiz). O hero de vidro 3D saiu (guardado em rolagem/versao-vidro/). Site antigo guardado em index-antigo.html.
 - Selo giratório "Scroll Down" do estilo virou "Não pinte • Envelope" (a skill proíbe texto de "role para baixo").
+
+- Pico reduzido a uma passada só (geladeira Dako); balcão e banheiro saíram a pedido do cliente ("3 fotos fica muita coisa"). Altura do pico: 5 → 2.5 telas.
+- Mostruário: cartelas padronizadas (240x320, sem giro) com texturas CC0 do ambientCG em public/fotos/acabamentos/ (720x960 WebP): Metal009, Plastic014A, PaintedPlaster003, Terrazzo013 (dessaturado), Wood066, Fabric004 (carbono repetido), Plastic012A, Plastic013A. Título mudou para "Acabamentos que a ON aplica" porque as imagens não são fotos dos trabalhos.
+- Abertura OFF → ON (public/ligar.js): site abre apagado, marca diz OFF, lâmpada apagada pendurada no centro, seta "Liga aqui" apontando pro OFF. Clique na marca ou na lâmpada: lâmpada pisca e acende, luz amarela se espalha, marca vira ON, o título se monta de novo e o site aparece em cores. Rolagem travada enquanto apagado. Sem JS ou com #âncora na URL, abre direto ligado.

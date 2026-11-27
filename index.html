@@ -1,252 +1,370 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ON Envelopamento | Não pinte, envelope. | Araquari SC</title>
-<meta name="description" content="Envelopamento e plotagem em Araquari e região (SC). Geladeiras, balcões, paredes, vitrines e veículos com cara de novos, sem pintura e sem quebra-quebra.">
-<link rel="icon" href="/fotos/icone-on-amarelo-128.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/sites-incriveis.css">
-<link rel="stylesheet" href="/estilo.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ON Envelopamento | Não pinte, envelope. | Araquari SC</title>
+  <meta name="description"
+    content="Envelopamento e plotagem em Araquari e região (SC). Geladeiras, balcões, paredes, vitrines e veículos com cara de novos, sem pintura e sem quebra-quebra.">
+  <link rel="icon" href="/fotos/icone-on-amarelo-128.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/sites-incriveis.css">
+  <link rel="stylesheet" href="/estilo.css">
+  <script>(function(){var j=false;try{j=localStorage.getItem("on-ligado")==="1"}catch(e){}var h=location.hash;if(!j&&(!h||h==="#topo"))document.documentElement.classList.add("desligado")})();</script>
 </head>
+
 <body>
 
-<!-- navegação flutuante -->
-<header class="nav">
-  <a class="nav-marca" href="#topo" aria-label="ON Envelopamento, início">
-    <img src="/fotos/icone-on-amarelo-128.png" alt="" width="40" height="40">
-  </a>
-  <nav class="nav-pilula" aria-label="Principal">
-    <a href="#transformacao">Antes/depois</a>
-    <a href="#servicos">Serviços</a>
-    <a href="#plotagem">Plotagem</a>
-    <a href="#como">Como funciona</a>
-  </nav>
-  <a class="nav-zap" href="https://wa.me/5547984405428?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto." target="_blank" rel="noopener">WhatsApp</a>
-</header>
+  <!-- navegação flutuante -->
+  <header class="nav">
+    <a class="nav-marca" href="#topo" aria-label="ON Envelopamento, início">
+      <img src="/fotos/icone-on-amarelo-128.png" alt="" width="40" height="40">
+      <span class="nav-nome" aria-hidden="true">ON</span>
+    </a>
+    <nav class="nav-pilula" aria-label="Principal">
+      <a href="#transformacao">Antes/depois</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#plotagem">Plotagem</a>
+      <a href="#como">Como funciona</a>
+    </nav>
+    <a class="nav-zap"
+      href="https://wa.me/5547984405428?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto."
+      target="_blank" rel="noopener">WhatsApp</a>
+  </header>
 
-<main id="topo">
-
-<!-- ============ 1. ABERTURA TIPOGRÁFICA ============ -->
-<section class="hero">
-  <h1 class="hero-titulo" data-fx="palavras" data-fx-duracao="900">Não pinte. Envelope.</h1>
-  <div class="hero-meta">
-    <p class="mono">Atendimento em<br>Araquari e região — SC</p>
-    <div class="selo" aria-hidden="true">
-      <svg viewBox="0 0 144 144">
-        <defs><path id="circulo" d="M72,72 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs>
-        <text><textPath href="#circulo">Não pinte • Envelope • Não pinte • Envelope • </textPath></text>
+  <!-- abertura: o site começa desligado (só com JS; ver ligar.js) -->
+  <div class="apagao" id="apagao">
+    <svg class="apagao-seta" aria-hidden="true">
+      <path class="seta-linha" />
+      <path class="seta-ponta" />
+    </svg>
+    <p class="apagao-dica"><span class="mono">Tá tudo apagado :( .</span>Ligue aqui</p>
+    <button class="lampada" type="button" aria-label="Ligar o site">
+      <svg viewBox="0 0 120 300" aria-hidden="true">
+        <line class="l-fio" x1="60" y1="0" x2="60" y2="120" />
+        <rect class="l-rosca" x="45" y="118" width="30" height="42" rx="4" />
+        <path class="l-rosca-risco" d="M45 130h30M45 140h30M45 150h30" />
+        <path class="l-vidro" d="M48 160 C48 178 20 190 20 226 A40 40 0 0 0 100 226 C100 190 72 178 72 160 Z" />
+        <path class="l-filamento" d="M53 162 L55 214 L59 204 L63 216 L67 204 L65 214 L67 162" />
       </svg>
-      <img src="/fotos/icone-on-amarelo-128.png" alt="" width="44" height="44">
-    </div>
-    <p class="mono hero-direita">Envelopamento<br>&amp; Plotagem</p>
+    </button>
   </div>
-  <div class="hero-rodape">
-    <p class="hero-apoio">Geladeiras, balcões, paredes, vitrines e veículos com cara de novos. Vinil de alta durabilidade, sem pintura e sem quebra-quebra.</p>
-    <a class="botao" href="https://wa.me/5547984405428?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto." target="_blank" rel="noopener">Pedir orçamento</a>
-  </div>
-</section>
 
-<!-- faixa inclinada com letreiro corrido -->
-<div class="faixa-letreiro" aria-hidden="true">
-  <div class="letreiro letreiro-a"><span>Envelopamento • Plotagem • Envelopamento • Plotagem • </span><span>Envelopamento • Plotagem • Envelopamento • Plotagem • </span></div>
-  <div class="letreiro letreiro-b"><span>Geladeiras • Balcões • Vitrines • Frotas • Paredes • Elevadores • Móveis • </span><span>Geladeiras • Balcões • Vitrines • Frotas • Paredes • Elevadores • Móveis • </span></div>
-</div>
+  <main id="topo">
 
-<!-- ============ 2. O PROBLEMA ============ -->
-<section id="problema" class="problema">
-  <p class="mono rotulo" data-fx="surgir">[01] O problema</p>
-  <h2 class="problema-titulo" data-fx="palavras" data-fx-duracao="1100">A geladeira enferrujou. O balcão desbotou. A parede descascou.</h2>
-  <div class="problema-pe">
-    <p class="problema-virada" data-fx="subir" data-fx-atraso="200">Trocar custa caro. Pintar vira obra.</p>
-    <p class="leitura" data-fx="subir" data-fx-atraso="400">Com envelopamento, a superfície ganha cor e acabamento novos por cima do que já existe. O original fica preservado por baixo, sem quebra-quebra.</p>
-  </div>
-</section>
-
-<!-- ============ 3. PICO: A TRANSFORMAÇÃO ============ -->
-<section id="transformacao" class="pico" data-fx-fixa data-fx-altura="5">
-  <div class="fx-palco pico-palco">
-    <p class="mono rotulo pico-rotulo">[02] A transformação</p>
-    <h2 class="pico-titulo">Uma passada.<br>Outra superfície.</h2>
-    <p class="pico-estado mono" aria-hidden="true"><span class="e-antes">Antes</span><span class="e-barra"></span><span class="e-depois">Depois</span></p>
-    <p class="pico-contador mono" aria-hidden="true"><span class="c-atual">01</span> / 03</p>
-
-    <div class="passadas">
-      <article class="passada" data-passada="0">
-        <div class="fotos">
-          <img class="antes" src="/fotos/geladeira-dako-antes.webp" alt="Antes: geladeira branca com marcas de ferrugem" width="670" height="852">
-          <img class="depois" src="/fotos/geladeira-dako-depois.webp" alt="Depois: a mesma geladeira envelopada em prata" width="670" height="852">
+    <!-- ============ 1. ABERTURA TIPOGRÁFICA ============ -->
+    <section class="hero">
+      <h1 class="hero-titulo" data-fx="palavras" data-fx-duracao="900">Não pinte. Envelope.</h1>
+      <div class="hero-meta">
+        <p class="mono">Atendimento em<br>Araquari e região — SC</p>
+        <div class="selo" aria-hidden="true">
+          <svg viewBox="0 0 144 144">
+            <defs>
+              <path id="circulo" d="M72,72 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0" />
+            </defs>
+            <text>
+              <textPath href="#circulo">Não pinte • Envelope • Não pinte • Envelope • </textPath>
+            </text>
+          </svg>
+          <img src="/fotos/icone-on-amarelo-128.png" alt="" width="44" height="44">
         </div>
-        <div class="legenda">
-          <h3>Geladeira renovada em prata</h3>
-          <p>Geladeira branca com marcas de ferrugem renovada com envelopamento prata: visual de nova sem trocar o eletrodoméstico.</p>
-        </div>
-      </article>
-      <article class="passada" data-passada="1">
-        <div class="fotos">
-          <img class="antes" src="/fotos/balcao-refrigerado-antes.webp" alt="Antes: balcão refrigerado com laterais laranja" width="640" height="495" style="object-position: 18% 50%">
-          <img class="depois" src="/fotos/balcao-refrigerado-depois.webp" alt="Depois: balcão refrigerado envelopado em branco" width="640" height="495" style="object-position: 80% 50%">
-        </div>
-        <div class="legenda">
-          <h3>Balcão refrigerado de laranja para branco</h3>
-          <p>Expositor refrigerado com as laterais laranja envelopado em branco, deixando o equipamento com cara de novo e combinando com a loja.</p>
-        </div>
-      </article>
-      <article class="passada" data-passada="2">
-        <div class="fotos">
-          <img class="antes" src="/fotos/banheiro-antes.webp" alt="Antes: banheiro com paredes manchadas e teto deteriorado" width="768" height="960">
-          <img class="depois" src="/fotos/banheiro-depois.webp" alt="Depois: paredes com adesivo verde texturizado e granilite, teto preto" width="768" height="960">
-        </div>
-        <div class="legenda">
-          <h3>Banheiro adesivado com teto em ACM</h3>
-          <p>Reforma completa sem quebra-quebra: paredes renovadas com adesivo decorativo (textura verde e granilite) e placa de ACM preta no teto.</p>
-        </div>
-      </article>
-    </div>
-
-    <div class="aplicador" aria-hidden="true">
-      <canvas class="bolhas"></canvas>
-      <div class="espatula"><span class="feltro"></span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 4. O QUE A ON FAZ ============ -->
-<section id="servicos" class="servicos">
-  <p class="mono rotulo">[03] O que a ON faz</p>
-  <ul class="lista-servicos">
-    <li class="servico" data-fx="subir">
-      <span class="servico-n mono">01</span>
-      <div class="servico-corpo">
-        <h2>Envelopamento</h2>
-        <p class="leitura">Renovação de eletrodomésticos, móveis, ambientes e veículos com vinil de alta durabilidade. Acabamento fosco, brilho, texturizado ou amadeirado.</p>
-        <ul class="tags"><li>Geladeiras e balcões</li><li>Paredes e mesas</li><li>Portas e elevadores</li><li>Veículos e frotas</li></ul>
+        <p class="mono hero-direita">Envelopamento<br>&amp; Plotagem</p>
       </div>
-      <svg class="servico-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 L19 5 M8 5 H19 V16" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-    </li>
-    <li class="servico" data-fx="subir" data-fx-atraso="120">
-      <span class="servico-n mono">02</span>
-      <div class="servico-corpo">
-        <h2>Plotagem</h2>
-        <p class="leitura">Recortes nítidos em vinil adesivo para identificação de marcas, vitrines e sinalizações, além de adesivos impressos com a sua arte.</p>
-        <ul class="tags"><li>Vitrines de lojas</li><li>Identificação de frotas</li><li>Adesivo perfurado</li><li>Refletivos</li></ul>
+      <div class="hero-rodape">
+        <p class="hero-apoio">Geladeiras, balcões, paredes, vitrines e veículos com cara de novos. Vinil de alta
+          durabilidade, sem pintura e sem quebra-quebra.</p>
+        <a class="botao"
+          href="https://wa.me/5547984405428?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto."
+          target="_blank" rel="noopener">Pedir orçamento</a>
       </div>
-      <svg class="servico-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 L19 5 M8 5 H19 V16" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
-    </li>
-  </ul>
+    </section>
 
-  <div class="mostruario" aria-label="Acabamentos já aplicados pela ON">
-    <p class="mono mostruario-titulo">Alguns acabamentos que já saíram daqui</p>
-    <ul class="amostras">
-      <li class="amostra" style="--img: url(/fotos/geladeira-dako-depois.webp); --pos: 48% 62%; --tam: 380%"><span class="amostra-nome">Prata</span><span class="amostra-uso">Geladeira</span></li>
-      <li class="amostra" style="--img: url(/fotos/jeep-laranja-frente.webp); --pos: 55% 42%; --tam: 600%"><span class="amostra-nome">Laranja</span><span class="amostra-uso">Jeep Compass</span></li>
-      <li class="amostra" style="--img: url(/fotos/banheiro-depois.webp); --pos: 45% 42%; --tam: 380%"><span class="amostra-nome">Verde texturizado</span><span class="amostra-uso">Banheiro</span></li>
-      <li class="amostra" style="--img: url(/fotos/banheiro-depois.webp); --pos: 50% 82%; --tam: 360%"><span class="amostra-nome">Granilite</span><span class="amostra-uso">Banheiro</span></li>
-      <li class="amostra" style="--img: url(/fotos/guitarra-amadeirada.webp); --pos: 30% 93%; --tam: 700%"><span class="amostra-nome">Amadeirado</span><span class="amostra-uso">Guitarra</span></li>
-      <li class="amostra" style="--img: url(/fotos/mesa-redonda-textura.webp); --pos: 50% 50%; --tam: 260%"><span class="amostra-nome">Texturizado escuro</span><span class="amostra-uso">Mesa</span></li>
-      <li class="amostra" style="--img: url(/fotos/elevador-preto-fosco.webp); --pos: 40% 55%; --tam: 420%"><span class="amostra-nome">Preto fosco</span><span class="amostra-uso">Elevadores</span></li>
-      <li class="amostra" style="--img: url(/fotos/balcao-refrigerado-depois.webp); --pos: 70% 55%; --tam: 420%"><span class="amostra-nome">Branco</span><span class="amostra-uso">Balcão refrigerado</span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============ 4b. PLOTAGEM: a lâmina recorta, o excesso descasca ============ -->
-<section id="plotagem" class="plotagem" data-fx-fixa data-fx-altura="3">
-  <div class="fx-palco plotagem-palco">
-    <div class="plotagem-texto">
-      <p class="mono rotulo">[04] Plotagem</p>
-      <h2>Recorte nítido, letra por letra.</h2>
-      <p class="leitura">A lâmina do plotter segue o desenho da sua marca no vinil. Depois o excesso é retirado e fica só o que vai para a vitrine, o carro ou a parede.</p>
-      <p class="plotagem-fase mono" aria-hidden="true"><span class="f-corte">Recorte</span><span class="f-desc">Descasque</span><span class="f-pronto">Pronto para aplicar</span></p>
+    <!-- faixa inclinada com letreiro corrido -->
+    <div class="faixa-letreiro" aria-hidden="true">
+      <div class="letreiro letreiro-a"><span>Envelopamento • Plotagem • Envelopamento • Plotagem •
+        </span><span>Envelopamento • Plotagem • Envelopamento • Plotagem • </span></div>
+      <div class="letreiro letreiro-b"><span>Geladeiras • Balcões • Vitrines • Frotas • Paredes • Elevadores • Móveis •
+        </span><span>Geladeiras • Balcões • Vitrines • Frotas • Paredes • Elevadores • Móveis • </span></div>
     </div>
-    <div class="base-corte" aria-hidden="true">
-      <svg class="vinil" viewBox="0 0 1000 420" preserveAspectRatio="xMidYMid meet">
-        <defs>
-          <mask id="furos" maskUnits="userSpaceOnUse">
-            <rect x="0" y="0" width="1000" height="420" fill="#fff"/>
-            <text class="letras" x="500" y="270" text-anchor="middle" textLength="820" lengthAdjust="spacingAndGlyphs" fill="#000">PLOTAGEM</text>
-          </mask>
-          <clipPath id="corte-feito"><rect id="corte-rect" x="0" y="0" width="0" height="420"/></clipPath>
-        </defs>
-        <rect class="liner" x="40" y="60" width="920" height="300"/>
-        <text class="letras letras-vinil" x="500" y="270" text-anchor="middle" textLength="820" lengthAdjust="spacingAndGlyphs">PLOTAGEM</text>
-        <g class="sobra">
-          <rect x="40" y="60" width="920" height="300" fill="#F2C200" mask="url(#furos)"/>
-        </g>
-        <text class="letras letras-corte" x="500" y="270" text-anchor="middle" textLength="820" lengthAdjust="spacingAndGlyphs" clip-path="url(#corte-feito)">PLOTAGEM</text>
-        <g class="carro">
-          <rect class="trilho" x="0" y="18" width="1000" height="14"/>
-          <g class="cabeca">
-            <rect x="-26" y="6" width="52" height="40" fill="#000"/>
-            <rect x="-4" y="44" width="8" height="18" fill="#000"/>
-            <path d="M -4 62 L 4 62 L 0 74 Z" fill="#000"/>
-          </g>
-        </g>
-      </svg>
-    </div>
-  </div>
-</section>
 
-<!-- ============ 5. DA IDEIA À APLICAÇÃO ============ -->
-<section id="como" class="como">
-  <div class="como-titulo">
-    <p class="mono rotulo">[05] Como funciona</p>
-    <h2 data-fx="subir">Da ideia à aplicação.</h2>
-    <p class="leitura" data-fx="subir" data-fx-atraso="150">Não tem o arquivo pronto? Sem problema. Uma foto do local ou do móvel, um desenho com medidas ou uma referência da internet já bastam.</p>
-  </div>
-  <ol class="passos">
-    <li><span class="passo-n mono">01</span><div><h3>Você envia o pedido</h3><p>Uma foto, medidas ou arquivo com a descrição do que deseja envelopar ou recortar.</p></div></li>
-    <li><span class="passo-n mono">02</span><div><h3>Análise e orientação</h3><p>Indicamos o material correto, o acabamento ideal e checamos a viabilidade da aplicação.</p></div></li>
-    <li><span class="passo-n mono">03</span><div><h3>Orçamento claro</h3><p>Você recebe valores transparentes, prazo de execução e formas de pagamento direto no WhatsApp.</p></div></li>
-    <li><span class="passo-n mono">04</span><div><h3>Produção e aplicação</h3><p>Produzimos com equipamento próprio e combinamos a aplicação no local, a entrega ou a retirada.</p></div></li>
-  </ol>
-</section>
+    <!-- ============ 2. O PROBLEMA ============ -->
+    <section id="problema" class="problema">
+      <p class="mono rotulo" data-fx="surgir">[01] O problema</p>
+      <h2 class="problema-titulo" data-fx="palavras" data-fx-duracao="1100">A geladeira enferrujou. O balcão desbotou. A
+        parede descascou.</h2>
+      <div class="problema-pe">
+        <p class="problema-virada" data-fx="subir" data-fx-atraso="200">Trocar custa caro. Pintar vira obra.</p>
+        <p class="leitura" data-fx="subir" data-fx-atraso="400">Com envelopamento, a superfície ganha cor e acabamento
+          novos por cima do que já existe. O original fica preservado por baixo, sem quebra-quebra.</p>
+      </div>
+    </section>
 
-<!-- ============ 6. PROVA ============ -->
-<section id="prova" class="prova">
-  <div class="prova-numero">
-    <p class="numero"><span data-fx="contar" data-fx-fim="100" data-fx-prefixo="+" data-fx-duracao="1800">+0</span></p>
-    <p class="mono numero-rotulo">Projetos executados<br>100% sob medida</p>
-  </div>
-  <ul class="mosaico">
-    <li data-fx="surgir"><img src="/fotos/vitrine-espaco-vip.webp" alt="" width="1080" height="1080"><p class="mono">Vitrine do salão Espaço VIP</p></li>
-    <li data-fx="surgir" data-fx-atraso="120"><img src="/fotos/elevador-preto-fosco.webp" alt="" width="540" height="960"><p class="mono">Elevadores em preto fosco</p></li>
-    <li data-fx="surgir" data-fx-atraso="240"><img src="/fotos/moto-refletivos.webp" alt="" width="1080" height="810"><p class="mono">Refletivos recortados para moto</p></li>
-    <li data-fx="surgir" data-fx-atraso="60"><img src="/fotos/geladeira-plotagem.webp" alt="" width="670" height="852"><p class="mono">Geladeira com arte personalizada</p></li>
-    <li data-fx="surgir" data-fx-atraso="180"><img src="/fotos/padaria-portas-perfurado.webp" alt="" width="1080" height="1350"><p class="mono">Portas de padaria com adesivo perfurado</p></li>
-    <li data-fx="surgir" data-fx-atraso="300"><img src="/fotos/guitarra-amadeirada.webp" alt="" width="480" height="854"><p class="mono">Guitarra em vinil amadeirado</p></li>
-  </ul>
-  <a class="mono prova-insta" href="https://www.instagram.com/on.envelopamento/" target="_blank" rel="noopener">Mais trabalhos no Instagram → @on.envelopamento</a>
-</section>
+    <!-- ============ 3. PICO: A TRANSFORMAÇÃO ============ -->
+    <section id="transformacao" class="pico" data-fx-fixa data-fx-altura="2.5">
+      <div class="fx-palco pico-palco">
+        <p class="mono rotulo pico-rotulo">[02] A transformação</p>
+        <h2 class="pico-titulo">Uma passada.<br>Outra superfície.</h2>
+        <p class="pico-estado mono" aria-hidden="true"><span class="e-antes">Antes</span><span
+            class="e-barra"></span><span class="e-depois">Depois</span></p>
 
-<!-- ============ 7. FECHAMENTO ============ -->
-<section id="contato" class="fechamento">
-  <h2 class="fechamento-titulo" data-fx="subir">Manda uma foto.</h2>
-  <p class="fechamento-sub" data-fx="subir" data-fx-atraso="120">A ON cuida do resto.</p>
-  <a class="cta" href="https://wa.me/5547984405428?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto." target="_blank" rel="noopener">
-    <span class="cta-texto">Chamar no WhatsApp</span>
-    <span class="cta-filme" aria-hidden="true"></span>
-    <span class="cta-espatula" aria-hidden="true"></span>
-  </a>
-  <dl class="contatos">
-    <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5547984405428" target="_blank" rel="noopener">(47) 98440-5428</a></dd></div>
-    <div><dt>Atendimento</dt><dd>Seg a Sex, 08h30 às 18h00<br>Sáb, 09h00 às 13h00</dd></div>
-    <div><dt>Onde</dt><dd>Araquari e região, SC</dd></div>
-    <div><dt>E-mail</dt><dd><a href="mailto:contato@onenvelopamento.com.br">contato@onenvelopamento.com.br</a></dd></div>
-  </dl>
-  <footer class="rodape mono">
-    <span>© ON Envelopamento — Não pinte, envelope.</span>
-    <span class="rodape-links"><a href="https://www.instagram.com/on.envelopamento/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/5547984405428" target="_blank" rel="noopener">WhatsApp</a></span>
-  </footer>
-</section>
+        <div class="passadas">
+          <article class="passada" data-passada="0">
+            <div class="fotos">
+              <img class="antes" src="/fotos/geladeira-dako-antes.webp"
+                alt="Antes: geladeira branca com marcas de ferrugem" width="670" height="852">
+              <img class="depois" src="/fotos/geladeira-dako-depois.webp"
+                alt="Depois: a mesma geladeira envelopada em prata" width="670" height="852">
+            </div>
+            <div class="legenda">
+              <h3>Geladeira renovada em prata</h3>
+              <p>Geladeira branca com marcas de ferrugem renovada com envelopamento prata: visual de nova sem trocar o
+                eletrodoméstico.</p>
+            </div>
+          </article>
+        </div>
 
-</main>
+        <div class="aplicador" aria-hidden="true">
+          <canvas class="bolhas"></canvas>
+          <div class="espatula"><span class="feltro"></span></div>
+        </div>
+      </div>
+    </section>
 
-<script src="/sites-incriveis.js" defer></script>
-<script src="/espatula.js" defer></script>
-<script src="/plotter.js" defer></script>
+    <!-- ============ 4. O QUE A ON FAZ ============ -->
+    <section id="servicos" class="servicos">
+      <p class="mono rotulo">[03] O que a ON faz</p>
+      <ul class="lista-servicos">
+        <li class="servico" data-fx="subir">
+          <span class="servico-n mono">01</span>
+          <div class="servico-corpo">
+            <h2>Envelopamento</h2>
+            <p class="leitura">Renovação de eletrodomésticos, móveis, ambientes e veículos com vinil de alta
+              durabilidade. Acabamento fosco, brilho, texturizado ou amadeirado.</p>
+            <ul class="tags">
+              <li>Geladeiras e balcões</li>
+              <li>Paredes e mesas</li>
+              <li>Portas e elevadores</li>
+              <li>Veículos e frotas</li>
+            </ul>
+          </div>
+          <svg class="servico-seta" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 19 L19 5 M8 5 H19 V16" fill="none" stroke="currentColor" stroke-width="2.5" />
+          </svg>
+        </li>
+        <li class="servico" data-fx="subir" data-fx-atraso="120">
+          <span class="servico-n mono">02</span>
+          <div class="servico-corpo">
+            <h2>Plotagem</h2>
+            <p class="leitura">Recortes nítidos em vinil adesivo para identificação de marcas, vitrines e sinalizações,
+              além de adesivos impressos com a sua arte.</p>
+            <ul class="tags">
+              <li>Vitrines de lojas</li>
+              <li>Identificação de frotas</li>
+              <li>Adesivo perfurado</li>
+              <li>Refletivos</li>
+            </ul>
+          </div>
+          <svg class="servico-seta" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 19 L19 5 M8 5 H19 V16" fill="none" stroke="currentColor" stroke-width="2.5" />
+          </svg>
+        </li>
+      </ul>
+
+      <div class="mostruario" aria-label="Acabamentos já aplicados pela ON">
+        <p class="mono mostruario-titulo">Acabamentos que a ON aplica</p>
+        <ul class="amostras">
+          <li class="amostra"><img src="/fotos/acabamentos/prata.webp" alt="" width="720" height="960"><span
+              class="amostra-n">01</span><span class="amostra-info"><span class="amostra-nome">Prata</span><span
+                class="amostra-uso">Ex.: Geladeira</span></span></li>
+          <li class="amostra"><img src="/fotos/acabamentos/laranja.webp" alt="" width="720" height="960"><span
+              class="amostra-n">02</span><span class="amostra-info"><span class="amostra-nome">Laranja</span><span
+                class="amostra-uso">Ex.: Jeep Compass</span></span></li>
+          <li class="amostra"><img src="/fotos/acabamentos/verde-texturizado.webp" alt="" width="720" height="960"><span
+              class="amostra-n">03</span><span class="amostra-info"><span class="amostra-nome">Verde
+                texturizado</span><span class="amostra-uso">Ex.: Banheiro</span></span></li>
+          <li class="amostra"><img src="/fotos/acabamentos/granilite.webp" alt="" width="720" height="960"><span
+              class="amostra-n">04</span><span class="amostra-info"><span class="amostra-nome">Granilite</span><span
+                class="amostra-uso">Ex.: Banheiro</span></span></li>
+          <li class="amostra"><img src="/fotos/acabamentos/amadeirado.webp" alt="" width="720" height="960"><span
+              class="amostra-n">05</span><span class="amostra-info"><span class="amostra-nome">Amadeirado</span><span
+                class="amostra-uso">Ex.: Guitarra</span></span></li>
+          <li class="amostra"><img src="/fotos/acabamentos/texturizado-escuro.webp" alt="" width="720"
+              height="960"><span class="amostra-n">06</span><span class="amostra-info"><span
+                class="amostra-nome">Texturizado escuro</span><span class="amostra-uso">Ex.: Mesa</span></span></li>
+          <li class="amostra"><img src="/fotos/acabamentos/preto-fosco.webp" alt="" width="720" height="960"><span
+              class="amostra-n">07</span><span class="amostra-info"><span class="amostra-nome">Preto fosco</span><span
+                class="amostra-uso">Ex.: Elevadores</span></span></li>
+          <li class="amostra"><img src="/fotos/acabamentos/branco.webp" alt="" width="720" height="960"><span
+              class="amostra-n">08</span><span class="amostra-info"><span class="amostra-nome">Branco</span><span
+                class="amostra-uso">Ex.: Balcão refrigerado</span></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 4b. PLOTAGEM: a lâmina recorta, o excesso descasca ============ -->
+    <section id="plotagem" class="plotagem" data-fx-fixa data-fx-altura="3">
+      <div class="fx-palco plotagem-palco">
+        <div class="plotagem-texto">
+          <p class="mono rotulo">[04] Plotagem</p>
+          <h2>Recorte nítido, letra por letra.</h2>
+          <p class="leitura">A lâmina do plotter segue o desenho da sua marca no vinil. Depois o excesso é retirado e
+            fica só o que vai para a vitrine, o carro ou a parede.</p>
+          <p class="plotagem-fase mono" aria-hidden="true"><span class="f-corte">Recorte</span><span
+              class="f-desc">Descasque</span><span class="f-pronto">Pronto para aplicar</span></p>
+        </div>
+        <div class="base-corte" aria-hidden="true">
+          <svg class="vinil" viewBox="0 0 1000 420" preserveAspectRatio="xMidYMid meet">
+            <defs>
+              <mask id="furos" maskUnits="userSpaceOnUse">
+                <rect x="0" y="0" width="1000" height="420" fill="#fff" />
+                <text class="letras" x="500" y="270" text-anchor="middle" textLength="820"
+                  lengthAdjust="spacingAndGlyphs" fill="#000">PLOTAGEM</text>
+              </mask>
+              <clipPath id="corte-feito">
+                <rect id="corte-rect" x="0" y="0" width="0" height="420" />
+              </clipPath>
+            </defs>
+            <rect class="liner" x="40" y="60" width="920" height="300" />
+            <text class="letras letras-vinil" x="500" y="270" text-anchor="middle" textLength="820"
+              lengthAdjust="spacingAndGlyphs">PLOTAGEM</text>
+            <g class="sobra">
+              <rect x="40" y="60" width="920" height="300" fill="#F2C200" mask="url(#furos)" />
+            </g>
+            <text class="letras letras-corte" x="500" y="270" text-anchor="middle" textLength="820"
+              lengthAdjust="spacingAndGlyphs" clip-path="url(#corte-feito)">PLOTAGEM</text>
+            <g class="carro">
+              <rect class="trilho" x="0" y="18" width="1000" height="14" />
+              <g class="cabeca">
+                <rect x="-26" y="6" width="52" height="40" fill="#000" />
+                <rect x="-4" y="44" width="8" height="18" fill="#000" />
+                <path d="M -4 62 L 4 62 L 0 74 Z" fill="#000" />
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. DA IDEIA À APLICAÇÃO ============ -->
+    <section id="como" class="como">
+      <div class="como-titulo">
+        <p class="mono rotulo">[05] Como funciona</p>
+        <h2 data-fx="subir">Da ideia à aplicação.</h2>
+        <p class="leitura" data-fx="subir" data-fx-atraso="150">Não tem o arquivo pronto? Sem problema. Uma foto do
+          local ou do móvel, um desenho com medidas ou uma referência da internet já bastam.</p>
+      </div>
+      <ol class="passos">
+        <li><span class="passo-n mono">01</span>
+          <div>
+            <h3>Você envia o pedido</h3>
+            <p>Uma foto, medidas ou arquivo com a descrição do que deseja envelopar ou recortar.</p>
+          </div>
+        </li>
+        <li><span class="passo-n mono">02</span>
+          <div>
+            <h3>Análise e orientação</h3>
+            <p>Indicamos o material correto, o acabamento ideal e checamos a viabilidade da aplicação.</p>
+          </div>
+        </li>
+        <li><span class="passo-n mono">03</span>
+          <div>
+            <h3>Orçamento claro</h3>
+            <p>Você recebe valores transparentes, prazo de execução e formas de pagamento direto no WhatsApp.</p>
+          </div>
+        </li>
+        <li><span class="passo-n mono">04</span>
+          <div>
+            <h3>Produção e aplicação</h3>
+            <p>Produzimos com equipamento próprio e combinamos a aplicação no local, a entrega ou a retirada.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ 6. PROVA ============ -->
+    <section id="prova" class="prova">
+      <div class="prova-numero">
+        <p class="numero"><span data-fx="contar" data-fx-fim="100" data-fx-prefixo="+" data-fx-duracao="1800">+0</span>
+        </p>
+        <p class="mono numero-rotulo">Projetos executados<br>100% sob medida</p>
+      </div>
+      <ul class="mosaico">
+        <li data-fx="surgir"><img src="/fotos/vitrine-espaco-vip.webp" alt="" width="1080" height="1080">
+          <p class="mono">Vitrine do salão Espaço VIP</p>
+        </li>
+        <li data-fx="surgir" data-fx-atraso="120"><img src="/fotos/elevador-preto-fosco.webp" alt="" width="540"
+            height="960">
+          <p class="mono">Elevadores em preto fosco</p>
+        </li>
+        <li data-fx="surgir" data-fx-atraso="240"><img src="/fotos/moto-refletivos.webp" alt="" width="1080"
+            height="810">
+          <p class="mono">Refletivos recortados para moto</p>
+        </li>
+        <li data-fx="surgir" data-fx-atraso="60"><img src="/fotos/geladeira-plotagem.webp" alt="" width="670"
+            height="852">
+          <p class="mono">Geladeira com arte personalizada</p>
+        </li>
+        <li data-fx="surgir" data-fx-atraso="180"><img src="/fotos/padaria-portas-perfurado.webp" alt="" width="1080"
+            height="1350">
+          <p class="mono">Portas de padaria com adesivo perfurado</p>
+        </li>
+        <li data-fx="surgir" data-fx-atraso="300"><img src="/fotos/guitarra-amadeirada.webp" alt="" width="480"
+            height="854">
+          <p class="mono">Guitarra em vinil amadeirado</p>
+        </li>
+      </ul>
+      <a class="mono prova-insta" href="https://www.instagram.com/on.envelopamento/" target="_blank" rel="noopener">
+        <svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle class="ig-ponto" cx="17.4" cy="6.6" r="1.1"/></svg><span>Mais trabalhos no Instagram →<br><strong>@on.envelopamento</strong></span></a>
+    </section>
+
+    <!-- ============ 7. FECHAMENTO ============ -->
+    <section id="contato" class="fechamento">
+      <h2 class="fechamento-titulo" data-fx="subir">Manda uma foto.</h2>
+      <p class="fechamento-sub" data-fx="subir" data-fx-atraso="120">A ON cuida do resto.</p>
+      <a class="cta"
+        href="https://wa.me/5547984405428?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto."
+        target="_blank" rel="noopener">
+        <span class="cta-texto">Chamar no WhatsApp</span>
+        <span class="cta-filme" aria-hidden="true"></span>
+        <span class="cta-espatula" aria-hidden="true"></span>
+      </a>
+      <dl class="contatos">
+        <div>
+          <dt>WhatsApp</dt>
+          <dd><a href="https://wa.me/5547984405428" target="_blank" rel="noopener">(47) 98440-5428</a></dd>
+        </div>
+        <div>
+          <dt>Atendimento</dt>
+          <dd>Seg a Sex, 08h30 às 18h00<br>Sáb, 09h00 às 13h00</dd>
+        </div>
+        <div>
+          <dt>Onde</dt>
+          <dd>Araquari e região, SC</dd>
+        </div>
+        <div>
+          <dt>E-mail</dt>
+          <dd><a href="mailto:contato@onenvelopamento.com.br">contato@onenvelopamento.com.br</a></dd>
+        </div>
+      </dl>
+      <footer class="rodape mono">
+        <span>© ON Envelopamento — Não pinte, envelope.</span>
+        <span class="rodape-links"><a href="https://www.instagram.com/on.envelopamento/" target="_blank"
+            rel="noopener"><svg class="ig ig-rodape" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle class="ig-ponto" cx="17.4" cy="6.6" r="1.1"/></svg>Instagram</a><a href="https://wa.me/5547984405428" target="_blank"
+            rel="noopener">WhatsApp</a></span>
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="/sites-incriveis.js" defer></script>
+  <script src="/espatula.js" defer></script>
+  <script src="/plotter.js" defer></script>
+  <script src="/ligar.js" defer></script>
 </body>
+
 </html>
