@@ -10,13 +10,17 @@
   var suave = function (a, b, x) { var t = limitar((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
 
   var fita, amostras, plot, corte, sobra, carro, cabeca, passos, listaPassos;
+  // último valor aplicado de cada cena: se a rolagem não mudou nada, não toca no DOM
+  var qAnt = -1, pAnt = -1, trilhaAnt = "";
 
   function mostruario() {
     if (!fita) return;
     var r = fita.parentElement.getBoundingClientRect();
     var q = limitar((innerHeight - r.top) / (innerHeight + r.height), 0, 1);
+    if (q === qAnt) return;
+    qAnt = q;
     var alcance = Math.max(fita.scrollWidth - innerWidth, 0);
-    fita.style.transform = "translateX(" + (-alcance * q).toFixed(1) + "px)";
+    fita.style.transform = "translate3d(" + (-alcance * q).toFixed(1) + "px,0,0)";
     amostras.forEach(function (a, i) {
       a.style.setProperty("--reflexo", (140 - q * 220 + i * 6).toFixed(1) + "%");
     });
@@ -28,6 +32,8 @@
     var percurso = plot.offsetHeight - innerHeight;
     if (percurso <= 0) return;
     var p = limitar(-r.top / percurso, 0, 1);
+    if (p === pAnt) return;
+    pAnt = p;
 
     // fase 1 — corte: a cabeça percorre a palavra subindo e descendo pelo contorno
     var c = suave(0.06, 0.6, p);
@@ -53,7 +59,8 @@
       li.classList.toggle("aceso", li.getBoundingClientRect().top < linha);
     });
     var r = listaPassos.getBoundingClientRect();
-    listaPassos.style.setProperty("--trilha", limitar((linha - r.top) / r.height, 0, 1).toFixed(3));
+    var t = limitar((linha - r.top) / r.height, 0, 1).toFixed(3);
+    if (t !== trilhaAnt) { trilhaAnt = t; listaPassos.style.setProperty("--trilha", t); }
   }
 
   var agendado = false;
@@ -80,7 +87,7 @@
       return;
     }
     addEventListener("scroll", pedir, { passive: true });
-    addEventListener("resize", pedir);
+    addEventListener("resize", function () { qAnt = pAnt = -1; pedir(); });
     quadro();
   }
 

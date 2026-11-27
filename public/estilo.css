@@ -206,7 +206,9 @@ h1, h2, .numero { font-family: var(--display); font-weight: 400; text-transform:
   transition: opacity 0.4s ease;
 }
 .fotos img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.fotos .depois { clip-path: polygon(0 0, var(--topo, 0%) 0, var(--base, 0%) 100%, 0 100%); }
+/* o "depois" é recortado pela linha de aplicação (clip-path definido em espatula.js) */
+.fotos .janela { position: absolute; inset: 0; }
+.fotos .janela .depois { clip-path: inset(0 100% 0 0); }
 .passada.ativa .fotos { opacity: 1; }
 
 .legenda {
@@ -254,6 +256,10 @@ h1, h2, .numero { font-family: var(--display); font-weight: 400; text-transform:
   transition: opacity 0.3s ease;
   will-change: transform;
 }
+/* brilho da película recém-assentada (atrás) e véu da película ainda solta (à frente) */
+.espatula .brilho, .espatula .veu { position: absolute; top: 7.6%; bottom: 7.6%; pointer-events: none; }
+.espatula .brilho { right: 100%; width: 90px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.22)); }
+.espatula .veu { left: 100%; width: 70px; background: linear-gradient(90deg, rgba(236,234,228,0.2), rgba(236,234,228,0)); }
 .espatula .feltro { position: absolute; right: -8px; top: 0; bottom: 0; width: 6px; background: var(--branco); border: 2px solid var(--preto); }
 
 @media (max-width: 860px) {
@@ -278,7 +284,8 @@ h1, h2, .numero { font-family: var(--display); font-weight: 400; text-transform:
 .fx-reduzido .passada { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 40px; align-items: center; }
 .fx-reduzido .fotos { grid-area: auto; justify-self: stretch; opacity: 1; height: auto; aspect-ratio: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; background: none; border: 0; overflow: visible; }
 .fx-reduzido .fotos img { position: static; aspect-ratio: 4 / 5; border: var(--borda); }
-.fx-reduzido .fotos .depois { clip-path: none; }
+.fx-reduzido .fotos .janela { position: static; width: auto; height: auto; left: auto; overflow: visible; transform: none !important; }
+.fx-reduzido .fotos .janela .depois { position: static; width: 100%; height: auto; transform: none !important; clip-path: none !important; }
 .fx-reduzido .legenda { grid-area: auto; opacity: 1; transform: none; margin: 0; }
 .fx-reduzido .aplicador, .fx-reduzido .pico-estado, .fx-reduzido .pico-contador { display: none; }
 @media (max-width: 860px) { .fx-reduzido .passada { grid-template-columns: 1fr; } }
@@ -639,3 +646,15 @@ html.ligando .apagao-dica, html.ligando .apagao-seta { opacity: 0; transition: o
   line-height: 1;
   transform: rotate(-2deg);
 }
+
+.e-barra-js::after { display: none; }
+
+/* cenas presas na tela, controladas pelos scripts da página (espatula.js, plotter.js).
+   Não usam data-fx-fixa: o motor gravaria --progresso a cada quadro e forçaria o
+   recálculo de estilo de toda a seção, sem nenhum CSS usar essa variável. */
+.cena-fixa { position: relative; }
+#transformacao { height: 250vh; }
+#plotagem { height: 300vh; }
+/* svh: altura estável no celular (dvh muda com a barra de endereço e força novo layout a cada rolagem) */
+.cena-fixa > .fx-palco { height: 100vh; height: 100svh; }
+.fx-reduzido #transformacao, .fx-reduzido #plotagem { height: auto; }

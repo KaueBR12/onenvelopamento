@@ -105,7 +105,7 @@
     </section>
 
     <!-- ============ 3. PICO: A TRANSFORMAÇÃO ============ -->
-    <section id="transformacao" class="pico" data-fx-fixa data-fx-altura="2.5">
+    <section id="transformacao" class="pico cena-fixa">
       <div class="fx-palco pico-palco">
         <p class="mono rotulo pico-rotulo">[02] A transformação</p>
         <h2 class="pico-titulo">Uma passada.<br>Outra superfície.</h2>
@@ -117,8 +117,8 @@
             <div class="fotos">
               <img class="antes" src="/fotos/geladeira-dako-antes.webp"
                 alt="Antes: geladeira branca com marcas de ferrugem" width="670" height="852">
-              <img class="depois" src="/fotos/geladeira-dako-depois.webp"
-                alt="Depois: a mesma geladeira envelopada em prata" width="670" height="852">
+              <div class="janela"><img class="depois" src="/fotos/geladeira-dako-depois.webp"
+                alt="Depois: a mesma geladeira envelopada em prata" width="670" height="852"></div>
             </div>
             <div class="legenda">
               <h3>Geladeira renovada em prata</h3>
@@ -130,7 +130,7 @@
 
         <div class="aplicador" aria-hidden="true">
           <canvas class="bolhas"></canvas>
-          <div class="espatula"><span class="feltro"></span></div>
+          <div class="espatula"><span class="brilho"></span><span class="veu"></span><span class="feltro"></span></div>
         </div>
       </div>
     </section>
@@ -207,7 +207,7 @@
     </section>
 
     <!-- ============ 4b. PLOTAGEM: a lâmina recorta, o excesso descasca ============ -->
-    <section id="plotagem" class="plotagem" data-fx-fixa data-fx-altura="3">
+    <section id="plotagem" class="plotagem cena-fixa">
       <div class="fx-palco plotagem-palco">
         <div class="plotagem-texto">
           <p class="mono rotulo">[04] Plotagem</p>
